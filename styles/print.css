@@ -1,0 +1,21 @@
+/* Ransome Hudson print.css */
+
+body {
+    background: white;
+    color: black;
+    font: serif;
+}
+
+nav, .image-gallery {
+    display: none;
+}
+
+section {
+    page-break-inside: avoid;
+    margin-bottom: 1rem;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,137 @@
+/* Ransome Hudson main.css */
+
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Base Typography */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: azure;
+}
+
+/* Layout Structure */
+
+header, nav, main, footer {
+    margin-bottom: 1.5rem;
+
+}
+
+/* Navigation - Mobile First Design (Stacked) */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    padding: 0.75rem;
+    background-color: #333;
+    color: white;
+    text-align: center;
+}
+
+nav a:hover {
+    background-color: #555;
+}
+
+/* Sections */
+section {
+    background: white;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 6px;
+}
+
+/* Image Gallery */
+.imgae-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+figure {
+    background: #fafafa;
+    padding: 0.5rem;
+    border-radius: 6px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+    nav ul {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    nav a {
+        width: auto;
+    }
+
+    .imgae-gallery {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    figure {
+        width: 48%;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+    body {
+        display: grid;
+        grid-template-columns: 250px 1fr;
+        grid-template-areas: 
+        "header header"
+        "nav main"
+        "footer footer";
+        gap: 1rem;
+    }
+
+    header {
+        grid-area: header;
+    }
+    nav {
+        grid-area: nav;
+    }
+    main {
+        grid-area: main;
+    }
+    footer {
+        grid-area: footer;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    figure {
+        width: 30%;
+    }
+}
